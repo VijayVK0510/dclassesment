@@ -1,0 +1,1 @@
+print("Sample 3: Hello, World!")
